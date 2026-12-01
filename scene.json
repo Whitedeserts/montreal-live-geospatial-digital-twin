@@ -4258,7 +4258,7 @@
       "disablePopup": false,
       "title": "Buildings • Esri-hosted OSM 3D citywide",
       "url": "https://basemaps3d.arcgis.com/arcgis/rest/services/OpenStreetMap3D_Buildings_v1/SceneServer/layers/0",
-      "visibility": false,
+      "visibility": true,
       "layerDefinition": {
         "minScale": 0,
         "maxScale": 0,
@@ -4911,22 +4911,22 @@
             "latestWkid": 3857,
             "wkid": 102100
           },
-          "x": -8183198.905039711,
-          "y": 5691697.041357212,
-          "z": 4151.048629214056
+          "x": -8188577.327048882,
+          "y": 5699356.934915054,
+          "z": 713.4468018971384
         },
-        "heading": 325.00000000000273,
-        "tilt": 62.00000000000193
+        "heading": 303.18222253194864,
+        "tilt": 65.19924788274942
       },
       "targetGeometry": {
         "spatialReference": {
           "latestWkid": 3857,
           "wkid": 102100
         },
-        "xmin": -8194774.4102706,
-        "ymin": 5697429.609156613,
-        "xmax": -8183758.707122358,
-        "ymax": 5703282.990371561
+        "xmin": -8191109.876161451,
+        "ymin": 5699607.33015163,
+        "xmax": -8189518.832322784,
+        "ymax": 5701377.87636966
       }
     }
   }

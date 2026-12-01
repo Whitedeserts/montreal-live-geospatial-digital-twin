@@ -1,0 +1,411 @@
+{
+  "version": "0.3",
+  "kind": "app",
+  "generatedAt": "2026-10-28T15:32:30.342Z",
+  "item": {
+    "title": "Montréal Live Geospatial Digital Twin",
+    "subtitle": "Explore • Mobility • Environment / Exploration • Mobilité • Environnement"
+  },
+  "map": {
+    "type": "webscene",
+    "path": "./scene.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "map",
+    "showHeader": true,
+    "theme": {
+      "mode": "dark",
+      "accent": "default",
+      "design": {
+        "schemaVersion": 1,
+        "id": "ledger",
+        "name": "Ledger",
+        "source": {
+          "kind": "built-in"
+        },
+        "sourceSha256": "966a335f92bea041a87699f9cbb2a753d1a00dcdc19c7de0e97d3ac0c127d160",
+        "guidance": "# Ledger\n\n## Overview\n\nFor apps about value and markets: real estate, retail sites, customers, sales territories, insurance and investment. The reader weighs a decision and expects polish. Quiet and expensive, like a private banking screen at dusk.\n\n## Colors\n\nDark mode is slate with soft periwinkle as the accent. Light mode is warm bone paper with a deep indigo accent, a slate header and apricot figures on it. Color is used sparingly: one accent, and warm neutrals that keep it from feeling cold.\n\n## Typography\n\nOne sans, with the app title and the figures large at a quiet medium weight. Titles are sentence case. Give money with its currency and period, and a change with its direction. Content a behavior draws inherits the page's font and size.\n\n## Layout\n\nFavor a wide, quiet side panel for comparing a small set of properties or market measures beside the map.\n\n## Elevation & Depth\n\nSoft shadows under cards. Floating panels are smoked glass: translucent with a strong blur.\n\n## Shapes\n\nLarge round corners on panels and blocks; chips stay fully round.\n\n## Components\n\n- **KPI:** two to four headline figures with currency and period: total value, average price, change on the year.\n- **List:** properties, sites or accounts, with the value as the subtitle; a ranked `chart` compares territories.\n- **Selector:** chips for a category or a level; `steps` for an ordered sequence such as dates or phases.\n- **Chart:** sorted bars to rank, a donut only for parts of one whole.\n- **Buttons:** one primary action in a panel, labeled with a short verb.\n\n## Map\n\nA dark gray basemap in dark mode and a light gray one in light mode, so graduated symbols and value classes carry the color.\n\n## Do's and Don'ts\n\n- Do state currency, period and source.\n- Do keep panels few and well spaced.\n- Don't add a second accent.\n- Don't fill the page with small cards.",
+        "tokens": {
+          "light": {
+            "background": "#f1eae3",
+            "surface": "#fffdfb",
+            "surfaceRaised": "#e9e4dd",
+            "foreground": "#151820",
+            "foregroundMuted": "#565b64",
+            "border": "#d9d5cf",
+            "accent": "#3e4999",
+            "accentHover": "#374087",
+            "accentActive": "#2f3774",
+            "accentLabel": "#ffffff",
+            "chrome": "#151820",
+            "chromeText": "#f4f1ed",
+            "chromeAccent": "#f4ba87"
+          },
+          "dark": {
+            "background": "#0e1017",
+            "surface": "#151820",
+            "surfaceRaised": "#1e212a",
+            "foreground": "#f4f1ed",
+            "foregroundMuted": "#999fa9",
+            "border": "#2a2e36",
+            "accent": "#a0b0f4",
+            "accentHover": "#abb9f5",
+            "accentActive": "#b7c3f7",
+            "accentLabel": "#0f1223"
+          },
+          "typography": {
+            "fontFamily": "\"Segoe UI\", \"Helvetica Neue\", Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+            "bodySize": 14,
+            "headingSize": 16,
+            "titleSize": 30,
+            "lineHeight": 1.5,
+            "titleWeight": 500,
+            "titleLetterSpacing": -0.022
+          },
+          "spacing": {
+            "gap": 16,
+            "padding": 16
+          },
+          "radius": 16,
+          "overlay": {
+            "opacity": 0.86,
+            "blur": 20
+          },
+          "chart": {
+            "light": [
+              "#3e4999",
+              "#aa5f04",
+              "#1f7fa2",
+              "#b4514e",
+              "#3d873f",
+              "#aa5182",
+              "#098777",
+              "#7a792a"
+            ],
+            "dark": [
+              "#a0b0f4",
+              "#cab043",
+              "#ef87d7",
+              "#92c268",
+              "#f78d9b",
+              "#48cba1",
+              "#f49665",
+              "#29d5e4"
+            ]
+          },
+          "style": {
+            "depth": "soft",
+            "figures": "display"
+          }
+        }
+      }
+    },
+    "layout": {
+      "header": {
+        "hidden": false,
+        "height": "auto",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "viewport-mobility"
+          }
+        ]
+      },
+      "left": {
+        "hidden": false,
+        "width": "clamp(230px, 24vw, 320px)",
+        "title": "Explore / Explorer",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "operations-controls",
+            "title": "Modes & layers / Modes et couches"
+          },
+          {
+            "type": "customMount",
+            "id": "mobility-controls",
+            "title": "Mobility tools / Outils de mobilité"
+          },
+          {
+            "type": "customMount",
+            "id": "zoning-tools",
+            "title": "Verdun zoning / Zonage"
+          },
+          {
+            "type": "customMount",
+            "id": "navigation-help",
+            "title": "3D navigation / Navigation 3D"
+          }
+        ]
+      },
+      "right": {
+        "hidden": false,
+        "width": "clamp(250px, 26vw, 340px)",
+        "title": "Details / Détails",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "selection-details",
+            "title": "Selected feature / Entité choisie"
+          },
+          {
+            "type": "customMount",
+            "id": "camera-browser",
+            "title": "Camera explorer / Caméras"
+          },
+          {
+            "type": "customMount",
+            "id": "data-status",
+            "title": "Data health / État des données"
+          }
+        ]
+      },
+      "footer": {
+        "hidden": false,
+        "height": "auto",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "text",
+            "id": "data-caveat",
+            "content": "Map-area counts include hidden or obscured locations, not just visible symbols. / Les comptes incluent les lieux masqués. • STM: static February 2024 / février 2024 • Verdun zoning only / Zonage de Verdun seulement",
+            "format": "plain"
+          }
+        ]
+      }
+    },
+    "layoutMode": "docked",
+    "widgets": [
+      {
+        "id": "home",
+        "type": "home",
+        "slot": "top-left",
+        "config": {}
+      },
+      {
+        "id": "legend",
+        "type": "legend",
+        "slot": "bottom-right",
+        "title": "Legend — Verdun zoning",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "behaviors": [
+      {
+        "id": "osm-selection-dispatch",
+        "label": "OSM building selection to unified details",
+        "bundlePath": "./runtime/behaviors/osm-selection-dispatch-c5edeb9567b44ed8.js",
+        "sourceSha256": "c5edeb9567b44ed8384d1c88fb6dd10d28ddb32c20eb0996ef794c244bbe9218",
+        "modulePaths": [],
+        "config": {},
+        "mounts": [],
+        "ownedLayerIds": [],
+        "interactions": [
+          {
+            "id": "osm-feature-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "1a186ce9cbb-layer-21"
+            },
+            "actionId": "inspect-osm-building"
+          }
+        ],
+        "installedAt": "2026-11-24T07:47:51.418Z"
+      },
+      {
+        "id": "empty-map-deselect",
+        "label": "Clear feature selection when empty map space is clicked",
+        "bundlePath": "./runtime/behaviors/empty-map-deselect-9e70bb42d2cfdae2.js",
+        "sourceSha256": "9e70bb42d2cfdae20527d3c81af1176ba9a57f3bbbced21ca8291501fa18ff3a",
+        "modulePaths": [],
+        "config": {
+          "selectableLayerIds": [
+            "1a186b6974c-layer-19",
+            "mtl-live-bixi",
+            "1a18690524f-layer-58",
+            "mtl-metro-routes",
+            "1a18690543b-layer-59",
+            "mtl-metro-stations",
+            "1a1869055bd-layer-60",
+            "1a186904644-layer-3",
+            "1a186ce9cbb-layer-21",
+            "1a186904fc8-layer-57",
+            "1a188e05dc5-layer-26"
+          ]
+        },
+        "mounts": [],
+        "ownedLayerIds": [],
+        "interactions": [
+          {
+            "id": "empty-map-click",
+            "trigger": {
+              "type": "map-click"
+            },
+            "actionId": "deselect-on-empty-map"
+          }
+        ],
+        "installedAt": "2026-11-26T21:44:59.360Z"
+      },
+      {
+        "id": "montreal-live-operations",
+        "label": "Unified bilingual Montréal explorer",
+        "bundlePath": "./runtime/behaviors/montreal-live-operations-ed475556309db80e.js",
+        "sourceSha256": "ed475556309db80efdb3684d0659513bfe8bb3017bff29da5ceb1f4972bacfa3",
+        "modulePaths": [
+          "esri/core/reactiveUtils"
+        ],
+        "config": {
+          "traffic": "1a186b69273-layer-18",
+          "cameras": "1a186b6974c-layer-19",
+          "busRoutes": "1a18690524f-layer-58",
+          "metroRoutes": "mtl-metro-routes",
+          "busStops": "1a18690543b-layer-59",
+          "stations": "mtl-metro-stations",
+          "trees": "1a1869055bd-layer-60",
+          "buildings": "1a186904644-layer-3",
+          "osm": "1a186ce9cbb-layer-21",
+          "parks": "1a186904fc8-layer-57",
+          "heat": "1a186908853-layer-64",
+          "zoning": "1a188e05dc5-layer-26",
+          "bixiInfo": "https://gbfs.velobixi.com/gbfs/en/station_information.json",
+          "bixiStatus": "https://gbfs.velobixi.com/gbfs/en/station_status.json"
+        },
+        "mounts": [
+          "operations-controls",
+          "mobility-controls",
+          "zoning-tools",
+          "selection-details",
+          "camera-browser",
+          "viewport-mobility",
+          "data-status"
+        ],
+        "ownedLayerIds": [
+          "mtl-live-bixi"
+        ],
+        "interactions": [
+          {
+            "id": "camera-feature-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "1a186b6974c-layer-19"
+            },
+            "actionId": "show-feature"
+          },
+          {
+            "id": "bixi-feature-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "mtl-live-bixi"
+            },
+            "actionId": "show-feature"
+          },
+          {
+            "id": "bus-route-feature-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "1a18690524f-layer-58"
+            },
+            "actionId": "show-feature"
+          },
+          {
+            "id": "metro-route-feature-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "mtl-metro-routes"
+            },
+            "actionId": "show-feature"
+          },
+          {
+            "id": "bus-stop-feature-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "1a18690543b-layer-59"
+            },
+            "actionId": "show-feature"
+          },
+          {
+            "id": "station-feature-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "mtl-metro-stations"
+            },
+            "actionId": "show-feature"
+          },
+          {
+            "id": "tree-feature-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "1a1869055bd-layer-60"
+            },
+            "actionId": "show-feature"
+          },
+          {
+            "id": "building-feature-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "1a186904644-layer-3"
+            },
+            "actionId": "show-feature"
+          },
+          {
+            "id": "park-feature-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "1a186904fc8-layer-57"
+            },
+            "actionId": "show-feature"
+          },
+          {
+            "id": "zoning-feature-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "1a188e05dc5-layer-26"
+            },
+            "actionId": "show-feature"
+          }
+        ],
+        "installedAt": "2026-11-27T17:42:53.370Z"
+      },
+      {
+        "id": "scene-navigation-guide",
+        "label": "Esri-style 3D navigation guide and view shortcuts",
+        "bundlePath": "./runtime/behaviors/scene-navigation-guide-912853bb4eb6a356.js",
+        "sourceSha256": "912853bb4eb6a3564f7bdd6732500b31737be95878048dcd67c16d55abbd2273",
+        "modulePaths": [],
+        "config": {},
+        "mounts": [
+          "navigation-help"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-11-30T16:11:59.669Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "33fec3f8-f1ad-4459-9d15-35357cbf56ac",
+    "presentationMode": "app",
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://www.arcgis.com",
+      "mapId": "output-d0314051-db37-440d-bc9b-2ff4b0c708ec",
+      "mapName": "New Conversation",
+      "viewMode": "3d",
+      "capturedAt": "2026-10-29T07:29:21.681Z"
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": [],
+    "notes": [
+      "No synthetic data. Live vehicles and road restrictions not connected; static routes must not be labelled currently active.",
+      "City-sourced buildings, municipal cartography, STM municipal snapshot and Montréal parks/tree services."
+    ]
+  }
+}

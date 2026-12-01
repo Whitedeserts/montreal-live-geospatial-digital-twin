@@ -1,0 +1,18 @@
+{
+  "kind": "arcgis-nova-deployable-app",
+  "version": "0.1",
+  "generatedAt": "2026-10-29T07:29:21.681Z",
+  "title": "Montréal Live Geospatial Digital Twin",
+  "authMode": "oauth",
+  "entry": "index.html",
+  "sourceAppPath": "outputs/apps/2026-10-28T15-32-30-33fec3f8-f1ad-4459-9d15-35357cbf56ac/index.html",
+  "files": {
+    "app": "app.json",
+    "map": "scene.json",
+    "runtime": "app.js",
+    "auth": "standalone-auth.js"
+  },
+  "portalUrl": "https://www.arcgis.com",
+  "appId": "SSYTehRz9TRORGdz",
+  "deploymentUrl": "https://whitedeserts.github.io/montreal-live-geospatial-digital-twin/"
+}

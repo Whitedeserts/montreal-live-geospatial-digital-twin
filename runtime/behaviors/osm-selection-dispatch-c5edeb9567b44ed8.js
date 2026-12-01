@@ -1,0 +1,1 @@
+export default function(app){app.actions.register('inspect-osm-building',input=>app.actions.invoke('show-feature',input));}

@@ -1,0 +1,4933 @@
+{
+  "operationalLayers": [
+    {
+      "id": "1a186904c2f-layer-56",
+      "opacity": 0.75,
+      "title": "Rues • Montréal municipal basemap",
+      "url": "https://tiles.arcgis.com/tiles/cDXczVv5LUqant4Y/arcgis/rest/services/fond_carte_geomatique/MapServer",
+      "visibility": true,
+      "itemId": "59c85d10a2bc4941928a9d819afbe176",
+      "layerType": "ArcGISTiledMapServiceLayer",
+      "blendMode": "normal"
+    },
+    {
+      "id": "1a186904644-layer-3",
+      "opacity": 1,
+      "title": "Bâtiments • City-sourced 3D buildings",
+      "url": "https://tiles.arcgis.com/tiles/P3ePLMYs2RVChkJx/arcgis/rest/services/Building_Montreal/SceneServer/layers/0",
+      "visibility": false,
+      "layerDefinition": {
+        "minScale": 0,
+        "maxScale": 0
+      },
+      "itemId": "f4b4881270124343a4cc2f847f86f54c",
+      "layerType": "ArcGISSceneServiceLayer",
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "name",
+                "isEditable": true,
+                "label": "Name",
+                "visible": true
+              },
+              {
+                "fieldName": "description",
+                "isEditable": true,
+                "label": "Description",
+                "visible": true
+              },
+              {
+                "fieldName": "attribution",
+                "isEditable": true,
+                "label": "Attribution/Source",
+                "visible": true
+              },
+              {
+                "fieldName": "generator",
+                "isEditable": true,
+                "label": "Source",
+                "visible": true
+              },
+              {
+                "fieldName": "BuildingShellFID",
+                "isEditable": true,
+                "label": "BuildingShell Feature ID",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "name",
+            "isEditable": true,
+            "label": "Name",
+            "visible": true
+          },
+          {
+            "fieldName": "description",
+            "isEditable": true,
+            "label": "Description",
+            "visible": true
+          },
+          {
+            "fieldName": "attribution",
+            "isEditable": true,
+            "label": "Attribution/Source",
+            "visible": true
+          },
+          {
+            "fieldName": "generator",
+            "isEditable": true,
+            "label": "Source",
+            "visible": true
+          },
+          {
+            "fieldName": "BuildingShellFID",
+            "isEditable": true,
+            "label": "BuildingShell Feature ID",
+            "visible": true
+          }
+        ],
+        "title": "{name}"
+      }
+    },
+    {
+      "id": "1a186904fc8-layer-57",
+      "title": "Parcs et espaces publics",
+      "url": "https://services2.arcgis.com/Hc1GO2uRPLk6Rkn0/arcgis/rest/services/V_Parcs_analyse_Tous/FeatureServer/0",
+      "visibility": true,
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "elevationInfo": {
+          "mode": "onTheGround"
+        },
+        "fieldConfigurations": [
+          {
+            "name": "superficie",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "PolygonSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Fill",
+                  "material": {
+                    "color": [
+                      76,
+                      133,
+                      102
+                    ],
+                    "transparency": 60
+                  },
+                  "outline": {
+                    "color": [
+                      65,
+                      114,
+                      81
+                    ],
+                    "transparency": 30,
+                    "size": 0.6
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "specifique_nom",
+                "isEditable": true,
+                "label": "specifique_nom",
+                "visible": true
+              },
+              {
+                "fieldName": "gestionnaire_resolved",
+                "isEditable": true,
+                "label": "gestionnaire_resolved",
+                "visible": true
+              },
+              {
+                "fieldName": "typo_sdss_n2_resolved",
+                "isEditable": true,
+                "label": "typo_sdss_n2_resolved",
+                "visible": true
+              },
+              {
+                "fieldName": "superficie",
+                "isEditable": true,
+                "label": "superficie",
+                "visible": true
+              },
+              {
+                "fieldName": "num_index",
+                "isEditable": true,
+                "label": "num_index",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "specifique_nom",
+            "isEditable": true,
+            "label": "specifique_nom",
+            "visible": true
+          },
+          {
+            "fieldName": "gestionnaire_resolved",
+            "isEditable": true,
+            "label": "gestionnaire_resolved",
+            "visible": true
+          },
+          {
+            "fieldName": "typo_sdss_n2_resolved",
+            "isEditable": true,
+            "label": "typo_sdss_n2_resolved",
+            "visible": true
+          },
+          {
+            "fieldName": "superficie",
+            "isEditable": true,
+            "label": "superficie",
+            "visible": true
+          },
+          {
+            "fieldName": "num_index",
+            "isEditable": true,
+            "label": "num_index",
+            "visible": true
+          }
+        ],
+        "title": "{type_nom} {specifique_nom}"
+      }
+    },
+    {
+      "id": "1a18690524f-layer-58",
+      "opacity": 0.85,
+      "title": "Bus • Routes (2024 snapshot)",
+      "url": "https://services1.arcgis.com/cDXczVv5LUqant4Y/arcgis/rest/services/STM/FeatureServer/1",
+      "visibility": false,
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "minScale": 45000,
+        "definitionExpression": "route_id NOT IN (1,2,4,5)",
+        "elevationInfo": {
+          "mode": "onTheGround"
+        },
+        "fieldConfigurations": [
+          {
+            "name": "route_id",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "LineSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Line",
+                  "material": {
+                    "color": [
+                      49,
+                      108,
+                      159
+                    ],
+                    "transparency": 25
+                  },
+                  "join": "round",
+                  "cap": "round",
+                  "size": 1.7,
+                  "pattern": {
+                    "type": "style",
+                    "style": "solid"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "route_id",
+                "isEditable": true,
+                "label": "route_id",
+                "visible": true
+              },
+              {
+                "fieldName": "route_name",
+                "isEditable": true,
+                "label": "route_name",
+                "visible": true
+              },
+              {
+                "fieldName": "headsign",
+                "isEditable": true,
+                "label": "headsign",
+                "visible": true
+              },
+              {
+                "fieldName": "service_id",
+                "isEditable": true,
+                "label": "service_id",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "route_id",
+            "isEditable": true,
+            "label": "route_id",
+            "visible": true
+          },
+          {
+            "fieldName": "route_name",
+            "isEditable": true,
+            "label": "route_name",
+            "visible": true
+          },
+          {
+            "fieldName": "headsign",
+            "isEditable": true,
+            "label": "headsign",
+            "visible": true
+          },
+          {
+            "fieldName": "service_id",
+            "isEditable": true,
+            "label": "service_id",
+            "visible": true
+          }
+        ],
+        "title": "STM {route_id} — {route_name}"
+      }
+    },
+    {
+      "id": "1a18690543b-layer-59",
+      "title": "Bus • Stops",
+      "url": "https://services1.arcgis.com/cDXczVv5LUqant4Y/arcgis/rest/services/STM/FeatureServer/0",
+      "visibility": false,
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "minScale": 10000,
+        "definitionExpression": "MetroEdicu = 'B'",
+        "elevationInfo": {
+          "mode": "onTheGround"
+        },
+        "fieldConfigurations": [
+          {
+            "name": "wheelchair",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "shelter",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "PointSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Icon",
+                  "material": {
+                    "color": [
+                      85,
+                      141,
+                      187
+                    ]
+                  },
+                  "resource": {
+                    "primitive": "circle"
+                  },
+                  "size": 5,
+                  "outline": {
+                    "color": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "size": 0.8
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "stop_id",
+                "isEditable": true,
+                "label": "stop_id",
+                "visible": true
+              },
+              {
+                "fieldName": "stop_name",
+                "isEditable": true,
+                "label": "stop_name",
+                "visible": true
+              },
+              {
+                "fieldName": "route_id",
+                "isEditable": true,
+                "label": "route_id",
+                "visible": true
+              },
+              {
+                "fieldName": "wheelchair",
+                "isEditable": true,
+                "label": "wheelchair",
+                "visible": true
+              },
+              {
+                "fieldName": "shelter",
+                "isEditable": true,
+                "label": "shelter",
+                "visible": true
+              },
+              {
+                "fieldName": "MetroEdicu",
+                "isEditable": true,
+                "label": "MetroEdicu",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "stop_id",
+            "isEditable": true,
+            "label": "stop_id",
+            "visible": true
+          },
+          {
+            "fieldName": "stop_name",
+            "isEditable": true,
+            "label": "stop_name",
+            "visible": true
+          },
+          {
+            "fieldName": "route_id",
+            "isEditable": true,
+            "label": "route_id",
+            "visible": true
+          },
+          {
+            "fieldName": "wheelchair",
+            "isEditable": true,
+            "label": "wheelchair",
+            "visible": true
+          },
+          {
+            "fieldName": "shelter",
+            "isEditable": true,
+            "label": "shelter",
+            "visible": true
+          },
+          {
+            "fieldName": "MetroEdicu",
+            "isEditable": true,
+            "label": "MetroEdicu",
+            "visible": true
+          }
+        ],
+        "title": "{stop_name}"
+      }
+    },
+    {
+      "id": "1a1869055bd-layer-60",
+      "opacity": 1,
+      "title": "Arbres • Municipal inventory",
+      "url": "https://services2.arcgis.com/Hc1GO2uRPLk6Rkn0/arcgis/rest/services/Inventaire_arbre_TOTAL_VUE/FeatureServer/0",
+      "visibility": false,
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "minScale": 12000,
+        "elevationInfo": {
+          "mode": "onTheGround"
+        },
+        "fieldConfigurations": [
+          {
+            "name": "DHP_REV",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "COTE_SANTE",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "DATE_REV",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "short",
+              "hour12": "always",
+              "timeStyle": "short"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "uniqueValue",
+            "visualVariables": [
+              {
+                "type": "sizeInfo",
+                "field": "DHP_REV",
+                "legendOptions": {
+                  "title": "Illustrative size from trunk diameter — not measured height"
+                },
+                "axis": "all",
+                "stops": [
+                  {
+                    "label": "3 cm — small",
+                    "size": 3,
+                    "value": 3
+                  },
+                  {
+                    "label": "35 cm — typical",
+                    "size": 8,
+                    "value": 35
+                  },
+                  {
+                    "label": "136 cm — very large",
+                    "size": 20,
+                    "value": 136
+                  }
+                ]
+              }
+            ],
+            "valueExpression": "var species = Trim(DefaultValue($feature.ESSENCE_NOM, '')); if (IsEmpty(species)) { species = Trim(DefaultValue($feature.ESSENCE_NOM_EXIST, '')); } return First(Split(species, ' '));",
+            "valueExpressionTitle": "Recorded species → representative genus model",
+            "defaultLabel": "Other / unknown species — generic broadleaf model",
+            "defaultSymbol": {
+              "type": "PointSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Object",
+                  "resource": {
+                    "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/AcerPlatanoides.glb"
+                  },
+                  "width": 20.784199714660645,
+                  "height": 20.968518257141113,
+                  "depth": 16.180790424346924,
+                  "anchor": "bottom"
+                }
+              ],
+              "styleOrigin": {
+                "styleName": "EsriRealisticTreesStyle",
+                "name": "Acer"
+              }
+            },
+            "uniqueValueGroups": [
+              {
+                "classes": [
+                  {
+                    "label": "Acer • representative genus model",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Object",
+                          "resource": {
+                            "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/AcerPlatanoides.glb"
+                          },
+                          "width": 20.784199714660645,
+                          "height": 20.968518257141113,
+                          "depth": 16.180790424346924,
+                          "anchor": "bottom"
+                        }
+                      ],
+                      "styleOrigin": {
+                        "styleName": "EsriRealisticTreesStyle",
+                        "name": "Acer"
+                      }
+                    },
+                    "values": [
+                      [
+                        "Acer"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Pinus • representative genus model",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Object",
+                          "resource": {
+                            "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/PinusContorta.glb"
+                          },
+                          "width": 13.575380802154541,
+                          "height": 42.66417694091797,
+                          "depth": 12.65377140045166,
+                          "anchor": "bottom"
+                        }
+                      ],
+                      "styleOrigin": {
+                        "styleName": "EsriRealisticTreesStyle",
+                        "name": "Pinus"
+                      }
+                    },
+                    "values": [
+                      [
+                        "Pinus"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Picea • representative genus model",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Object",
+                          "resource": {
+                            "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/PiceaAbies.glb"
+                          },
+                          "width": 14.36311149597168,
+                          "height": 25.71328067779541,
+                          "depth": 14.423658847808838,
+                          "anchor": "bottom"
+                        }
+                      ],
+                      "styleOrigin": {
+                        "styleName": "EsriRealisticTreesStyle",
+                        "name": "Picea"
+                      }
+                    },
+                    "values": [
+                      [
+                        "Picea"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Tilia • representative genus model",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Object",
+                          "resource": {
+                            "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/TiliaAmericana.glb"
+                          },
+                          "width": 20.310648918151855,
+                          "height": 30.902088165283203,
+                          "depth": 20.519408226013184,
+                          "anchor": "bottom"
+                        }
+                      ],
+                      "styleOrigin": {
+                        "styleName": "EsriRealisticTreesStyle",
+                        "name": "Tilia"
+                      }
+                    },
+                    "values": [
+                      [
+                        "Tilia"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Quercus • representative genus model",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Object",
+                          "resource": {
+                            "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/QuercusAlba.glb"
+                          },
+                          "width": 28.821600914001465,
+                          "height": 27.70301342010498,
+                          "depth": 27.349101066589355,
+                          "anchor": "bottom"
+                        }
+                      ],
+                      "styleOrigin": {
+                        "styleName": "EsriRealisticTreesStyle",
+                        "name": "Quercus"
+                      }
+                    },
+                    "values": [
+                      [
+                        "Quercus"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Betula • representative genus model",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Object",
+                          "resource": {
+                            "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/BetulaPapyrifera.glb"
+                          },
+                          "width": 12.695581436157227,
+                          "height": 22.344497680664062,
+                          "depth": 11.834750175476074,
+                          "anchor": "bottom"
+                        }
+                      ],
+                      "styleOrigin": {
+                        "styleName": "EsriRealisticTreesStyle",
+                        "name": "Betula"
+                      }
+                    },
+                    "values": [
+                      [
+                        "Betula"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Fraxinus • representative genus model",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Object",
+                          "resource": {
+                            "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/FraxinusAmericana.glb"
+                          },
+                          "width": 22.850300788879395,
+                          "height": 26.50115203857422,
+                          "depth": 23.35490131378174,
+                          "anchor": "bottom"
+                        }
+                      ],
+                      "styleOrigin": {
+                        "styleName": "EsriRealisticTreesStyle",
+                        "name": "Fraxinus"
+                      }
+                    },
+                    "values": [
+                      [
+                        "Fraxinus"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Populus • representative genus model",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Object",
+                          "resource": {
+                            "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/PopulusTremuloides.glb"
+                          },
+                          "width": 10.873021125793457,
+                          "height": 18.52528476715088,
+                          "depth": 11.044549465179443,
+                          "anchor": "bottom"
+                        }
+                      ],
+                      "styleOrigin": {
+                        "styleName": "EsriRealisticTreesStyle",
+                        "name": "Populus"
+                      }
+                    },
+                    "values": [
+                      [
+                        "Populus"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Ulmus • representative genus model",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Object",
+                          "resource": {
+                            "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/UlmusMinor.glb"
+                          },
+                          "width": 22.235800743103027,
+                          "height": 24.680581092834473,
+                          "depth": 22.06879997253418,
+                          "anchor": "bottom"
+                        }
+                      ],
+                      "styleOrigin": {
+                        "styleName": "EsriRealisticTreesStyle",
+                        "name": "Ulmus"
+                      }
+                    },
+                    "values": [
+                      [
+                        "Ulmus"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Aesculus • representative genus model",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Object",
+                          "resource": {
+                            "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/AesculusHippocastanum.glb"
+                          },
+                          "width": 15.21815013885498,
+                          "height": 20.826091766357422,
+                          "depth": 14.090489864349365,
+                          "anchor": "bottom"
+                        }
+                      ],
+                      "styleOrigin": {
+                        "styleName": "EsriRealisticTreesStyle",
+                        "name": "Aesculus"
+                      }
+                    },
+                    "values": [
+                      [
+                        "Aesculus"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Juglans • representative genus model",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Object",
+                          "resource": {
+                            "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/JuglansRegia.glb"
+                          },
+                          "width": 12.964948654174805,
+                          "height": 10.49422550201416,
+                          "depth": 12.318140506744385,
+                          "anchor": "bottom"
+                        }
+                      ],
+                      "styleOrigin": {
+                        "styleName": "EsriRealisticTreesStyle",
+                        "name": "Juglans"
+                      }
+                    },
+                    "values": [
+                      [
+                        "Juglans"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Salix • representative genus model",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Object",
+                          "resource": {
+                            "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/SalixAlba.glb"
+                          },
+                          "width": 20.962101936340332,
+                          "height": 22.375435829162598,
+                          "depth": 22.01784038543701,
+                          "anchor": "bottom"
+                        }
+                      ],
+                      "styleOrigin": {
+                        "styleName": "EsriRealisticTreesStyle",
+                        "name": "Salix"
+                      }
+                    },
+                    "values": [
+                      [
+                        "Salix"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Platanus • representative genus model",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Object",
+                          "resource": {
+                            "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/PlatanusOccidentalis.glb"
+                          },
+                          "width": 21.73099994659424,
+                          "height": 29.247211456298828,
+                          "depth": 21.481999397277832,
+                          "anchor": "bottom"
+                        }
+                      ],
+                      "styleOrigin": {
+                        "styleName": "EsriRealisticTreesStyle",
+                        "name": "Platanus"
+                      }
+                    },
+                    "values": [
+                      [
+                        "Platanus"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Tsuga • representative conifer (spruce model)",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Object",
+                          "resource": {
+                            "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/PiceaAbies.glb"
+                          },
+                          "width": 14.36311149597168,
+                          "height": 25.71328067779541,
+                          "depth": 14.423658847808838,
+                          "anchor": "bottom"
+                        }
+                      ],
+                      "styleOrigin": {
+                        "styleName": "EsriRealisticTreesStyle",
+                        "name": "Picea"
+                      }
+                    },
+                    "values": [
+                      [
+                        "Tsuga"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ],
+            "uniqueValueInfos": [
+              {
+                "label": "Acer • representative genus model",
+                "symbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Object",
+                      "resource": {
+                        "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/AcerPlatanoides.glb"
+                      },
+                      "width": 20.784199714660645,
+                      "height": 20.968518257141113,
+                      "depth": 16.180790424346924,
+                      "anchor": "bottom"
+                    }
+                  ],
+                  "styleOrigin": {
+                    "styleName": "EsriRealisticTreesStyle",
+                    "name": "Acer"
+                  }
+                },
+                "value": "Acer"
+              },
+              {
+                "label": "Pinus • representative genus model",
+                "symbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Object",
+                      "resource": {
+                        "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/PinusContorta.glb"
+                      },
+                      "width": 13.575380802154541,
+                      "height": 42.66417694091797,
+                      "depth": 12.65377140045166,
+                      "anchor": "bottom"
+                    }
+                  ],
+                  "styleOrigin": {
+                    "styleName": "EsriRealisticTreesStyle",
+                    "name": "Pinus"
+                  }
+                },
+                "value": "Pinus"
+              },
+              {
+                "label": "Picea • representative genus model",
+                "symbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Object",
+                      "resource": {
+                        "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/PiceaAbies.glb"
+                      },
+                      "width": 14.36311149597168,
+                      "height": 25.71328067779541,
+                      "depth": 14.423658847808838,
+                      "anchor": "bottom"
+                    }
+                  ],
+                  "styleOrigin": {
+                    "styleName": "EsriRealisticTreesStyle",
+                    "name": "Picea"
+                  }
+                },
+                "value": "Picea"
+              },
+              {
+                "label": "Tilia • representative genus model",
+                "symbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Object",
+                      "resource": {
+                        "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/TiliaAmericana.glb"
+                      },
+                      "width": 20.310648918151855,
+                      "height": 30.902088165283203,
+                      "depth": 20.519408226013184,
+                      "anchor": "bottom"
+                    }
+                  ],
+                  "styleOrigin": {
+                    "styleName": "EsriRealisticTreesStyle",
+                    "name": "Tilia"
+                  }
+                },
+                "value": "Tilia"
+              },
+              {
+                "label": "Quercus • representative genus model",
+                "symbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Object",
+                      "resource": {
+                        "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/QuercusAlba.glb"
+                      },
+                      "width": 28.821600914001465,
+                      "height": 27.70301342010498,
+                      "depth": 27.349101066589355,
+                      "anchor": "bottom"
+                    }
+                  ],
+                  "styleOrigin": {
+                    "styleName": "EsriRealisticTreesStyle",
+                    "name": "Quercus"
+                  }
+                },
+                "value": "Quercus"
+              },
+              {
+                "label": "Betula • representative genus model",
+                "symbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Object",
+                      "resource": {
+                        "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/BetulaPapyrifera.glb"
+                      },
+                      "width": 12.695581436157227,
+                      "height": 22.344497680664062,
+                      "depth": 11.834750175476074,
+                      "anchor": "bottom"
+                    }
+                  ],
+                  "styleOrigin": {
+                    "styleName": "EsriRealisticTreesStyle",
+                    "name": "Betula"
+                  }
+                },
+                "value": "Betula"
+              },
+              {
+                "label": "Fraxinus • representative genus model",
+                "symbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Object",
+                      "resource": {
+                        "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/FraxinusAmericana.glb"
+                      },
+                      "width": 22.850300788879395,
+                      "height": 26.50115203857422,
+                      "depth": 23.35490131378174,
+                      "anchor": "bottom"
+                    }
+                  ],
+                  "styleOrigin": {
+                    "styleName": "EsriRealisticTreesStyle",
+                    "name": "Fraxinus"
+                  }
+                },
+                "value": "Fraxinus"
+              },
+              {
+                "label": "Populus • representative genus model",
+                "symbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Object",
+                      "resource": {
+                        "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/PopulusTremuloides.glb"
+                      },
+                      "width": 10.873021125793457,
+                      "height": 18.52528476715088,
+                      "depth": 11.044549465179443,
+                      "anchor": "bottom"
+                    }
+                  ],
+                  "styleOrigin": {
+                    "styleName": "EsriRealisticTreesStyle",
+                    "name": "Populus"
+                  }
+                },
+                "value": "Populus"
+              },
+              {
+                "label": "Ulmus • representative genus model",
+                "symbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Object",
+                      "resource": {
+                        "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/UlmusMinor.glb"
+                      },
+                      "width": 22.235800743103027,
+                      "height": 24.680581092834473,
+                      "depth": 22.06879997253418,
+                      "anchor": "bottom"
+                    }
+                  ],
+                  "styleOrigin": {
+                    "styleName": "EsriRealisticTreesStyle",
+                    "name": "Ulmus"
+                  }
+                },
+                "value": "Ulmus"
+              },
+              {
+                "label": "Aesculus • representative genus model",
+                "symbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Object",
+                      "resource": {
+                        "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/AesculusHippocastanum.glb"
+                      },
+                      "width": 15.21815013885498,
+                      "height": 20.826091766357422,
+                      "depth": 14.090489864349365,
+                      "anchor": "bottom"
+                    }
+                  ],
+                  "styleOrigin": {
+                    "styleName": "EsriRealisticTreesStyle",
+                    "name": "Aesculus"
+                  }
+                },
+                "value": "Aesculus"
+              },
+              {
+                "label": "Juglans • representative genus model",
+                "symbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Object",
+                      "resource": {
+                        "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/JuglansRegia.glb"
+                      },
+                      "width": 12.964948654174805,
+                      "height": 10.49422550201416,
+                      "depth": 12.318140506744385,
+                      "anchor": "bottom"
+                    }
+                  ],
+                  "styleOrigin": {
+                    "styleName": "EsriRealisticTreesStyle",
+                    "name": "Juglans"
+                  }
+                },
+                "value": "Juglans"
+              },
+              {
+                "label": "Salix • representative genus model",
+                "symbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Object",
+                      "resource": {
+                        "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/SalixAlba.glb"
+                      },
+                      "width": 20.962101936340332,
+                      "height": 22.375435829162598,
+                      "depth": 22.01784038543701,
+                      "anchor": "bottom"
+                    }
+                  ],
+                  "styleOrigin": {
+                    "styleName": "EsriRealisticTreesStyle",
+                    "name": "Salix"
+                  }
+                },
+                "value": "Salix"
+              },
+              {
+                "label": "Platanus • representative genus model",
+                "symbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Object",
+                      "resource": {
+                        "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/PlatanusOccidentalis.glb"
+                      },
+                      "width": 21.73099994659424,
+                      "height": 29.247211456298828,
+                      "depth": 21.481999397277832,
+                      "anchor": "bottom"
+                    }
+                  ],
+                  "styleOrigin": {
+                    "styleName": "EsriRealisticTreesStyle",
+                    "name": "Platanus"
+                  }
+                },
+                "value": "Platanus"
+              },
+              {
+                "label": "Tsuga • representative conifer (spruce model)",
+                "symbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Object",
+                      "resource": {
+                        "href": "https://static.arcgis.com/arcgis/styleItems/RealisticTrees/gltf/resource/PiceaAbies.glb"
+                      },
+                      "width": 14.36311149597168,
+                      "height": 25.71328067779541,
+                      "depth": 14.423658847808838,
+                      "anchor": "bottom"
+                    }
+                  ],
+                  "styleOrigin": {
+                    "styleName": "EsriRealisticTreesStyle",
+                    "name": "Picea"
+                  }
+                },
+                "value": "Tsuga"
+              }
+            ]
+          }
+        }
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "VARIETE_EXIST",
+                "isEditable": true,
+                "label": "Species",
+                "visible": true
+              },
+              {
+                "fieldName": "ARROND",
+                "isEditable": true,
+                "label": "Borough",
+                "visible": true
+              },
+              {
+                "fieldName": "COTE_SANTE",
+                "isEditable": true,
+                "label": "Health condition",
+                "visible": true
+              },
+              {
+                "fieldName": "DHP_REV",
+                "isEditable": true,
+                "label": "Trunk diameter",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "title": "Municipal tree"
+      }
+    },
+    {
+      "id": "1a186908853-layer-64",
+      "opacity": 0.55,
+      "title": "Environnement • Historical heat islands",
+      "visibility": false,
+      "layers": [
+        {
+          "id": "1a186908a77-layer-65",
+          "title": "ICU 20130820 Dissolve",
+          "url": "https://services6.arcgis.com/BwUjiH0fEQbghO9M/arcgis/rest/services/ICU_2013_2025_gdb/FeatureServer/5",
+          "visibility": false,
+          "itemId": "501b708bd0394a6aae8c08d5c8aaf7a3",
+          "layerType": "ArcGISFeatureLayer",
+          "layerDefinition": {
+            "elevationInfo": {
+              "mode": "onTheGround"
+            }
+          }
+        },
+        {
+          "id": "1a186908a78-layer-66",
+          "title": "ICU 20160625 Dissolve",
+          "url": "https://services6.arcgis.com/BwUjiH0fEQbghO9M/arcgis/rest/services/ICU_2013_2025_gdb/FeatureServer/4",
+          "visibility": false,
+          "itemId": "501b708bd0394a6aae8c08d5c8aaf7a3",
+          "layerType": "ArcGISFeatureLayer",
+          "layerDefinition": {
+            "elevationInfo": {
+              "mode": "onTheGround"
+            }
+          }
+        },
+        {
+          "id": "1a186908a78-layer-67",
+          "title": "ICU 20190609 Dissolve",
+          "url": "https://services6.arcgis.com/BwUjiH0fEQbghO9M/arcgis/rest/services/ICU_2013_2025_gdb/FeatureServer/3",
+          "visibility": false,
+          "itemId": "501b708bd0394a6aae8c08d5c8aaf7a3",
+          "layerType": "ArcGISFeatureLayer",
+          "layerDefinition": {
+            "elevationInfo": {
+              "mode": "onTheGround"
+            }
+          }
+        },
+        {
+          "id": "1a186908a78-layer-68",
+          "title": "ICU 20200620 Dissolve",
+          "url": "https://services6.arcgis.com/BwUjiH0fEQbghO9M/arcgis/rest/services/ICU_2013_2025_gdb/FeatureServer/2",
+          "visibility": false,
+          "itemId": "501b708bd0394a6aae8c08d5c8aaf7a3",
+          "layerType": "ArcGISFeatureLayer",
+          "layerDefinition": {
+            "elevationInfo": {
+              "mode": "onTheGround"
+            }
+          }
+        },
+        {
+          "id": "1a186908a78-layer-69",
+          "title": "ICU 20230706 Dissolve",
+          "url": "https://services6.arcgis.com/BwUjiH0fEQbghO9M/arcgis/rest/services/ICU_2013_2025_gdb/FeatureServer/1",
+          "visibility": false,
+          "itemId": "501b708bd0394a6aae8c08d5c8aaf7a3",
+          "layerType": "ArcGISFeatureLayer",
+          "layerDefinition": {
+            "elevationInfo": {
+              "mode": "onTheGround"
+            }
+          }
+        },
+        {
+          "id": "1a186908a78-layer-70",
+          "title": "ICU 20250821 Dissolve",
+          "url": "https://services6.arcgis.com/BwUjiH0fEQbghO9M/arcgis/rest/services/ICU_2013_2025_gdb/FeatureServer/0",
+          "visibility": true,
+          "itemId": "501b708bd0394a6aae8c08d5c8aaf7a3",
+          "layerType": "ArcGISFeatureLayer",
+          "layerDefinition": {
+            "elevationInfo": {
+              "mode": "onTheGround"
+            }
+          }
+        }
+      ],
+      "layerType": "GroupLayer",
+      "blendMode": "normal",
+      "visibilityMode": "exclusive"
+    },
+    {
+      "id": "mtl-metro-routes",
+      "title": "Métro • Lines (2024 snapshot)",
+      "url": "https://services1.arcgis.com/cDXczVv5LUqant4Y/arcgis/rest/services/STM/FeatureServer/1",
+      "visibility": false,
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "minScale": 200000,
+        "definitionExpression": "route_id IN (1,2,4,5)",
+        "elevationInfo": {
+          "mode": "onTheGround"
+        },
+        "fieldConfigurations": [
+          {
+            "name": "route_id",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "uniqueValue",
+            "field1": "route_id",
+            "uniqueValueGroups": [
+              {
+                "classes": [
+                  {
+                    "label": "Ligne 1 · Verte",
+                    "symbol": {
+                      "type": "LineSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Line",
+                          "material": {
+                            "color": [
+                              38,
+                              150,
+                              83
+                            ]
+                          },
+                          "join": "round",
+                          "cap": "round",
+                          "size": 4,
+                          "pattern": {
+                            "type": "style",
+                            "style": "solid"
+                          }
+                        }
+                      ]
+                    },
+                    "values": [
+                      [
+                        "1"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Ligne 2 · Orange",
+                    "symbol": {
+                      "type": "LineSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Line",
+                          "material": {
+                            "color": [
+                              237,
+                              138,
+                              37
+                            ]
+                          },
+                          "join": "round",
+                          "cap": "round",
+                          "size": 4,
+                          "pattern": {
+                            "type": "style",
+                            "style": "solid"
+                          }
+                        }
+                      ]
+                    },
+                    "values": [
+                      [
+                        "2"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Ligne 4 · Jaune",
+                    "symbol": {
+                      "type": "LineSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Line",
+                          "material": {
+                            "color": [
+                              228,
+                              198,
+                              55
+                            ]
+                          },
+                          "join": "round",
+                          "cap": "round",
+                          "size": 4,
+                          "pattern": {
+                            "type": "style",
+                            "style": "solid"
+                          }
+                        }
+                      ]
+                    },
+                    "values": [
+                      [
+                        "4"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Ligne 5 · Bleue",
+                    "symbol": {
+                      "type": "LineSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Line",
+                          "material": {
+                            "color": [
+                              57,
+                              135,
+                              213
+                            ]
+                          },
+                          "join": "round",
+                          "cap": "round",
+                          "size": 4,
+                          "pattern": {
+                            "type": "style",
+                            "style": "solid"
+                          }
+                        }
+                      ]
+                    },
+                    "values": [
+                      [
+                        "5"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ],
+            "uniqueValueInfos": [
+              {
+                "label": "Ligne 1 · Verte",
+                "symbol": {
+                  "type": "LineSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Line",
+                      "material": {
+                        "color": [
+                          38,
+                          150,
+                          83
+                        ]
+                      },
+                      "join": "round",
+                      "cap": "round",
+                      "size": 4,
+                      "pattern": {
+                        "type": "style",
+                        "style": "solid"
+                      }
+                    }
+                  ]
+                },
+                "value": "1"
+              },
+              {
+                "label": "Ligne 2 · Orange",
+                "symbol": {
+                  "type": "LineSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Line",
+                      "material": {
+                        "color": [
+                          237,
+                          138,
+                          37
+                        ]
+                      },
+                      "join": "round",
+                      "cap": "round",
+                      "size": 4,
+                      "pattern": {
+                        "type": "style",
+                        "style": "solid"
+                      }
+                    }
+                  ]
+                },
+                "value": "2"
+              },
+              {
+                "label": "Ligne 4 · Jaune",
+                "symbol": {
+                  "type": "LineSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Line",
+                      "material": {
+                        "color": [
+                          228,
+                          198,
+                          55
+                        ]
+                      },
+                      "join": "round",
+                      "cap": "round",
+                      "size": 4,
+                      "pattern": {
+                        "type": "style",
+                        "style": "solid"
+                      }
+                    }
+                  ]
+                },
+                "value": "4"
+              },
+              {
+                "label": "Ligne 5 · Bleue",
+                "symbol": {
+                  "type": "LineSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Line",
+                      "material": {
+                        "color": [
+                          57,
+                          135,
+                          213
+                        ]
+                      },
+                      "join": "round",
+                      "cap": "round",
+                      "size": 4,
+                      "pattern": {
+                        "type": "style",
+                        "style": "solid"
+                      }
+                    }
+                  ]
+                },
+                "value": "5"
+              }
+            ]
+          }
+        }
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "route_id",
+                "isEditable": true,
+                "label": "route_id",
+                "visible": true
+              },
+              {
+                "fieldName": "route_name",
+                "isEditable": true,
+                "label": "route_name",
+                "visible": true
+              },
+              {
+                "fieldName": "headsign",
+                "isEditable": true,
+                "label": "headsign",
+                "visible": true
+              },
+              {
+                "fieldName": "service_id",
+                "isEditable": true,
+                "label": "service_id",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "route_id",
+            "isEditable": true,
+            "label": "route_id",
+            "visible": true
+          },
+          {
+            "fieldName": "route_name",
+            "isEditable": true,
+            "label": "route_name",
+            "visible": true
+          },
+          {
+            "fieldName": "headsign",
+            "isEditable": true,
+            "label": "headsign",
+            "visible": true
+          },
+          {
+            "fieldName": "service_id",
+            "isEditable": true,
+            "label": "service_id",
+            "visible": true
+          }
+        ],
+        "title": "STM {route_id} — {route_name}"
+      }
+    },
+    {
+      "id": "mtl-metro-stations",
+      "title": "Métro • Stations & entrances",
+      "url": "https://services1.arcgis.com/cDXczVv5LUqant4Y/arcgis/rest/services/STM/FeatureServer/0",
+      "visibility": false,
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "minScale": 90000,
+        "definitionExpression": "MetroEdicu IN ('S','E')",
+        "elevationInfo": {
+          "mode": "onTheGround"
+        },
+        "fieldConfigurations": [
+          {
+            "name": "wheelchair",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "shelter",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "uniqueValue",
+            "field1": "MetroEdicu",
+            "uniqueValueGroups": [
+              {
+                "classes": [
+                  {
+                    "label": "Métro station",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Icon",
+                          "material": {
+                            "color": [
+                              37,
+                              57,
+                              79
+                            ]
+                          },
+                          "resource": {
+                            "primitive": "kite"
+                          },
+                          "size": 11,
+                          "outline": {
+                            "color": [
+                              255,
+                              255,
+                              255
+                            ],
+                            "size": 1.8
+                          }
+                        }
+                      ]
+                    },
+                    "values": [
+                      [
+                        "S"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Métro entrance",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Icon",
+                          "material": {
+                            "color": [
+                              83,
+                              113,
+                              141
+                            ]
+                          },
+                          "resource": {
+                            "primitive": "square"
+                          },
+                          "size": 5,
+                          "outline": {
+                            "color": [
+                              255,
+                              255,
+                              255
+                            ],
+                            "size": 0.7
+                          }
+                        }
+                      ]
+                    },
+                    "values": [
+                      [
+                        "E"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ],
+            "uniqueValueInfos": [
+              {
+                "label": "Métro station",
+                "symbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Icon",
+                      "material": {
+                        "color": [
+                          37,
+                          57,
+                          79
+                        ]
+                      },
+                      "resource": {
+                        "primitive": "kite"
+                      },
+                      "size": 11,
+                      "outline": {
+                        "color": [
+                          255,
+                          255,
+                          255
+                        ],
+                        "size": 1.8
+                      }
+                    }
+                  ]
+                },
+                "value": "S"
+              },
+              {
+                "label": "Métro entrance",
+                "symbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Icon",
+                      "material": {
+                        "color": [
+                          83,
+                          113,
+                          141
+                        ]
+                      },
+                      "resource": {
+                        "primitive": "square"
+                      },
+                      "size": 5,
+                      "outline": {
+                        "color": [
+                          255,
+                          255,
+                          255
+                        ],
+                        "size": 0.7
+                      }
+                    }
+                  ]
+                },
+                "value": "E"
+              }
+            ]
+          }
+        }
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "stop_id",
+                "isEditable": true,
+                "label": "stop_id",
+                "visible": true
+              },
+              {
+                "fieldName": "stop_name",
+                "isEditable": true,
+                "label": "stop_name",
+                "visible": true
+              },
+              {
+                "fieldName": "route_id",
+                "isEditable": true,
+                "label": "route_id",
+                "visible": true
+              },
+              {
+                "fieldName": "wheelchair",
+                "isEditable": true,
+                "label": "wheelchair",
+                "visible": true
+              },
+              {
+                "fieldName": "shelter",
+                "isEditable": true,
+                "label": "shelter",
+                "visible": true
+              },
+              {
+                "fieldName": "MetroEdicu",
+                "isEditable": true,
+                "label": "MetroEdicu",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "stop_id",
+            "isEditable": true,
+            "label": "stop_id",
+            "visible": true
+          },
+          {
+            "fieldName": "stop_name",
+            "isEditable": true,
+            "label": "stop_name",
+            "visible": true
+          },
+          {
+            "fieldName": "route_id",
+            "isEditable": true,
+            "label": "route_id",
+            "visible": true
+          },
+          {
+            "fieldName": "wheelchair",
+            "isEditable": true,
+            "label": "wheelchair",
+            "visible": true
+          },
+          {
+            "fieldName": "shelter",
+            "isEditable": true,
+            "label": "shelter",
+            "visible": true
+          },
+          {
+            "fieldName": "MetroEdicu",
+            "isEditable": true,
+            "label": "MetroEdicu",
+            "visible": true
+          }
+        ],
+        "title": "{stop_name}"
+      }
+    },
+    {
+      "id": "1a186b69273-layer-18",
+      "opacity": 0.9,
+      "title": "Traffic • Esri World Traffic",
+      "url": "https://utility.arcgis.com/usrsvcs/appservices/ZzEG7Yh1ELrIyEm3/rest/services/World/Traffic/MapServer",
+      "visibility": false,
+      "layerType": "ArcGISMapServiceLayer",
+      "layers": [
+        {
+          "id": 0,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 0
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": -1,
+          "disablePopup": false,
+          "subLayerIds": [
+            1,
+            5
+          ],
+          "name": "North America",
+          "defaultVisibility": true
+        },
+        {
+          "id": 1,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 1
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 0,
+          "disablePopup": false,
+          "subLayerIds": [
+            2,
+            49,
+            3,
+            50,
+            4,
+            51
+          ],
+          "name": "North America Traffic Incidents",
+          "defaultVisibility": true
+        },
+        {
+          "id": 2,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 2
+            }
+          },
+          "showLegend": true,
+          "minScale": 25000001,
+          "maxScale": 400001,
+          "parentLayerId": 1,
+          "disablePopup": false,
+          "name": "Traffic Incidents Overview",
+          "defaultVisibility": false
+        },
+        {
+          "id": 49,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 49
+            }
+          },
+          "showLegend": true,
+          "minScale": 25000001,
+          "maxScale": 400001,
+          "parentLayerId": 1,
+          "disablePopup": false,
+          "name": "Road Closures Overview",
+          "defaultVisibility": false
+        },
+        {
+          "id": 3,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 3
+            }
+          },
+          "showLegend": true,
+          "minScale": 400000,
+          "maxScale": 100001,
+          "parentLayerId": 1,
+          "disablePopup": false,
+          "name": "Traffic Incidents Intermediate",
+          "defaultVisibility": true
+        },
+        {
+          "id": 50,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 50
+            }
+          },
+          "showLegend": true,
+          "minScale": 400000,
+          "maxScale": 100001,
+          "parentLayerId": 1,
+          "disablePopup": false,
+          "name": "Road Closures Intermediate",
+          "defaultVisibility": true
+        },
+        {
+          "id": 4,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0,
+              "renderer": {
+                "type": "uniqueValue",
+                "field1": "severity",
+                "defaultLabel": "Traffic incident",
+                "defaultSymbol": {
+                  "type": "PointSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Icon",
+                      "material": {
+                        "color": [
+                          255,
+                          204,
+                          51
+                        ]
+                      },
+                      "resource": {
+                        "primitive": "kite"
+                      },
+                      "size": 9,
+                      "outline": {
+                        "color": [
+                          75,
+                          51,
+                          0
+                        ],
+                        "size": 1
+                      }
+                    }
+                  ]
+                },
+                "uniqueValueGroups": [
+                  {
+                    "classes": [
+                      {
+                        "label": "Minor incident",
+                        "symbol": {
+                          "type": "PointSymbol3D",
+                          "symbolLayers": [
+                            {
+                              "type": "Icon",
+                              "material": {
+                                "color": [
+                                  255,
+                                  209,
+                                  102
+                                ]
+                              },
+                              "resource": {
+                                "primitive": "kite"
+                              },
+                              "size": 8,
+                              "outline": {
+                                "color": [
+                                  93,
+                                  72,
+                                  0
+                                ],
+                                "size": 1
+                              }
+                            }
+                          ]
+                        },
+                        "values": [
+                          [
+                            "1"
+                          ]
+                        ]
+                      },
+                      {
+                        "label": "Moderate incident",
+                        "symbol": {
+                          "type": "PointSymbol3D",
+                          "symbolLayers": [
+                            {
+                              "type": "Icon",
+                              "material": {
+                                "color": [
+                                  255,
+                                  159,
+                                  28
+                                ]
+                              },
+                              "resource": {
+                                "primitive": "kite"
+                              },
+                              "size": 11,
+                              "outline": {
+                                "color": [
+                                  97,
+                                  53,
+                                  0
+                                ],
+                                "size": 1.2
+                              }
+                            }
+                          ]
+                        },
+                        "values": [
+                          [
+                            "2"
+                          ]
+                        ]
+                      },
+                      {
+                        "label": "Major incident",
+                        "symbol": {
+                          "type": "PointSymbol3D",
+                          "symbolLayers": [
+                            {
+                              "type": "Icon",
+                              "material": {
+                                "color": [
+                                  230,
+                                  57,
+                                  70
+                                ]
+                              },
+                              "resource": {
+                                "primitive": "kite"
+                              },
+                              "size": 14,
+                              "outline": {
+                                "color": [
+                                  91,
+                                  7,
+                                  16
+                                ],
+                                "size": 1.4
+                              }
+                            }
+                          ]
+                        },
+                        "values": [
+                          [
+                            "3"
+                          ]
+                        ]
+                      },
+                      {
+                        "label": "Severe incident",
+                        "symbol": {
+                          "type": "PointSymbol3D",
+                          "symbolLayers": [
+                            {
+                              "type": "Icon",
+                              "material": {
+                                "color": [
+                                  157,
+                                  2,
+                                  8
+                                ]
+                              },
+                              "resource": {
+                                "primitive": "kite"
+                              },
+                              "size": 17,
+                              "outline": {
+                                "color": [
+                                  51,
+                                  0,
+                                  3
+                                ],
+                                "size": 1.6
+                              }
+                            }
+                          ]
+                        },
+                        "values": [
+                          [
+                            "4"
+                          ]
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "uniqueValueInfos": [
+                  {
+                    "label": "Minor incident",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Icon",
+                          "material": {
+                            "color": [
+                              255,
+                              209,
+                              102
+                            ]
+                          },
+                          "resource": {
+                            "primitive": "kite"
+                          },
+                          "size": 8,
+                          "outline": {
+                            "color": [
+                              93,
+                              72,
+                              0
+                            ],
+                            "size": 1
+                          }
+                        }
+                      ]
+                    },
+                    "value": "1"
+                  },
+                  {
+                    "label": "Moderate incident",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Icon",
+                          "material": {
+                            "color": [
+                              255,
+                              159,
+                              28
+                            ]
+                          },
+                          "resource": {
+                            "primitive": "kite"
+                          },
+                          "size": 11,
+                          "outline": {
+                            "color": [
+                              97,
+                              53,
+                              0
+                            ],
+                            "size": 1.2
+                          }
+                        }
+                      ]
+                    },
+                    "value": "2"
+                  },
+                  {
+                    "label": "Major incident",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Icon",
+                          "material": {
+                            "color": [
+                              230,
+                              57,
+                              70
+                            ]
+                          },
+                          "resource": {
+                            "primitive": "kite"
+                          },
+                          "size": 14,
+                          "outline": {
+                            "color": [
+                              91,
+                              7,
+                              16
+                            ],
+                            "size": 1.4
+                          }
+                        }
+                      ]
+                    },
+                    "value": "3"
+                  },
+                  {
+                    "label": "Severe incident",
+                    "symbol": {
+                      "type": "PointSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Icon",
+                          "material": {
+                            "color": [
+                              157,
+                              2,
+                              8
+                            ]
+                          },
+                          "resource": {
+                            "primitive": "kite"
+                          },
+                          "size": 17,
+                          "outline": {
+                            "color": [
+                              51,
+                              0,
+                              3
+                            ],
+                            "size": 1.6
+                          }
+                        }
+                      ]
+                    },
+                    "value": "4"
+                  }
+                ]
+              }
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 4
+            }
+          },
+          "showLegend": true,
+          "minScale": 100000,
+          "maxScale": 0,
+          "parentLayerId": 1,
+          "disablePopup": false,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "fields",
+                "fieldInfos": [
+                  {
+                    "fieldName": "incidenttype",
+                    "isEditable": true,
+                    "label": "Type",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "severity",
+                    "isEditable": true,
+                    "label": "Severity",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "description",
+                    "isEditable": true,
+                    "label": "Details",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "start_localtime",
+                    "isEditable": true,
+                    "label": "Starts",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "lastupdated_localtime",
+                    "isEditable": true,
+                    "label": "Last updated",
+                    "visible": true
+                  }
+                ]
+              }
+            ],
+            "title": "Traffic incident"
+          },
+          "name": "Traffic Incidents Detailed",
+          "defaultVisibility": true
+        },
+        {
+          "id": 51,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0,
+              "renderer": {
+                "type": "simple",
+                "label": "Road closure",
+                "symbol": {
+                  "type": "LineSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Line",
+                      "material": {
+                        "color": [
+                          255,
+                          140,
+                          26
+                        ]
+                      },
+                      "join": "round",
+                      "cap": "round",
+                      "size": 3.2,
+                      "pattern": {
+                        "type": "style",
+                        "style": "solid"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 51
+            }
+          },
+          "showLegend": true,
+          "minScale": 100000,
+          "maxScale": 0,
+          "parentLayerId": 1,
+          "disablePopup": false,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "fields",
+                "fieldInfos": [
+                  {
+                    "fieldName": "description",
+                    "isEditable": true,
+                    "label": "Details",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "start_localtime",
+                    "isEditable": true,
+                    "label": "Starts",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "end_localtime",
+                    "isEditable": true,
+                    "label": "Ends",
+                    "visible": true
+                  },
+                  {
+                    "fieldName": "lastupdated_localtime",
+                    "isEditable": true,
+                    "label": "Last updated",
+                    "visible": true
+                  }
+                ]
+              }
+            ],
+            "title": "Road closure"
+          },
+          "name": "Road Closures Detailed",
+          "defaultVisibility": true
+        },
+        {
+          "id": 5,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 5
+            }
+          },
+          "showLegend": true,
+          "minScale": 10000001,
+          "maxScale": 0,
+          "parentLayerId": 0,
+          "disablePopup": false,
+          "subLayerIds": [
+            6,
+            106,
+            7,
+            107
+          ],
+          "name": "North America Traffic",
+          "defaultVisibility": true
+        },
+        {
+          "id": 6,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 6
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 5,
+          "disablePopup": false,
+          "name": "Live Traffic",
+          "defaultVisibility": false
+        },
+        {
+          "id": 106,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 106
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 5,
+          "disablePopup": false,
+          "name": "Live Traffic (Legacy)",
+          "defaultVisibility": false
+        },
+        {
+          "id": 7,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 7
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 5,
+          "disablePopup": false,
+          "name": "Traffic",
+          "defaultVisibility": true
+        },
+        {
+          "id": 107,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 107
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 5,
+          "disablePopup": false,
+          "name": "Traffic (Legacy)",
+          "defaultVisibility": false
+        },
+        {
+          "id": 8,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 8
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": -1,
+          "disablePopup": false,
+          "subLayerIds": [
+            9,
+            13
+          ],
+          "name": "South America",
+          "defaultVisibility": true
+        },
+        {
+          "id": 9,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 9
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 8,
+          "disablePopup": false,
+          "subLayerIds": [
+            10,
+            52,
+            11,
+            53,
+            12,
+            54
+          ],
+          "name": "South America Traffic Incidents",
+          "defaultVisibility": true
+        },
+        {
+          "id": 10,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 10
+            }
+          },
+          "showLegend": true,
+          "minScale": 25000001,
+          "maxScale": 400001,
+          "parentLayerId": 9,
+          "disablePopup": false,
+          "name": "Traffic Incidents Overview",
+          "defaultVisibility": false
+        },
+        {
+          "id": 52,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 52
+            }
+          },
+          "showLegend": true,
+          "minScale": 25000001,
+          "maxScale": 400001,
+          "parentLayerId": 9,
+          "disablePopup": false,
+          "name": "Road Closures Overview",
+          "defaultVisibility": false
+        },
+        {
+          "id": 11,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 11
+            }
+          },
+          "showLegend": true,
+          "minScale": 400000,
+          "maxScale": 100001,
+          "parentLayerId": 9,
+          "disablePopup": false,
+          "name": "Traffic Incidents Intermediate",
+          "defaultVisibility": true
+        },
+        {
+          "id": 53,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 53
+            }
+          },
+          "showLegend": true,
+          "minScale": 400000,
+          "maxScale": 100001,
+          "parentLayerId": 9,
+          "disablePopup": false,
+          "name": "Road Closures Intermediate",
+          "defaultVisibility": true
+        },
+        {
+          "id": 12,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 12
+            }
+          },
+          "showLegend": true,
+          "minScale": 100000,
+          "maxScale": 0,
+          "parentLayerId": 9,
+          "disablePopup": false,
+          "name": "Traffic Incidents Detailed",
+          "defaultVisibility": true
+        },
+        {
+          "id": 54,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 54
+            }
+          },
+          "showLegend": true,
+          "minScale": 100000,
+          "maxScale": 0,
+          "parentLayerId": 9,
+          "disablePopup": false,
+          "name": "Road Closures Detailed",
+          "defaultVisibility": true
+        },
+        {
+          "id": 13,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 13
+            }
+          },
+          "showLegend": true,
+          "minScale": 10000001,
+          "maxScale": 0,
+          "parentLayerId": 8,
+          "disablePopup": false,
+          "subLayerIds": [
+            14,
+            114,
+            15,
+            115
+          ],
+          "name": "South America Traffic",
+          "defaultVisibility": true
+        },
+        {
+          "id": 14,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 14
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 13,
+          "disablePopup": false,
+          "name": "Live Traffic",
+          "defaultVisibility": false
+        },
+        {
+          "id": 114,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 114
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 13,
+          "disablePopup": false,
+          "name": "Live Traffic (Legacy)",
+          "defaultVisibility": false
+        },
+        {
+          "id": 15,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 15
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 13,
+          "disablePopup": false,
+          "name": "Traffic",
+          "defaultVisibility": true
+        },
+        {
+          "id": 115,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 115
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 13,
+          "disablePopup": false,
+          "name": "Traffic (Legacy)",
+          "defaultVisibility": false
+        },
+        {
+          "id": 16,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 16
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": -1,
+          "disablePopup": false,
+          "subLayerIds": [
+            17,
+            21
+          ],
+          "name": "Europe",
+          "defaultVisibility": true
+        },
+        {
+          "id": 17,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 17
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 16,
+          "disablePopup": false,
+          "subLayerIds": [
+            18,
+            55,
+            19,
+            56,
+            20,
+            57
+          ],
+          "name": "Europe Traffic Incidents",
+          "defaultVisibility": true
+        },
+        {
+          "id": 18,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 18
+            }
+          },
+          "showLegend": true,
+          "minScale": 25000001,
+          "maxScale": 400001,
+          "parentLayerId": 17,
+          "disablePopup": false,
+          "name": "Traffic Incidents Overview",
+          "defaultVisibility": false
+        },
+        {
+          "id": 55,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 55
+            }
+          },
+          "showLegend": true,
+          "minScale": 25000001,
+          "maxScale": 400001,
+          "parentLayerId": 17,
+          "disablePopup": false,
+          "name": "Road Closures Overview",
+          "defaultVisibility": false
+        },
+        {
+          "id": 19,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 19
+            }
+          },
+          "showLegend": true,
+          "minScale": 400000,
+          "maxScale": 100001,
+          "parentLayerId": 17,
+          "disablePopup": false,
+          "name": "Traffic Incidents Intermediate",
+          "defaultVisibility": true
+        },
+        {
+          "id": 56,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 56
+            }
+          },
+          "showLegend": true,
+          "minScale": 400000,
+          "maxScale": 100001,
+          "parentLayerId": 17,
+          "disablePopup": false,
+          "name": "Road Closures Intermediate",
+          "defaultVisibility": true
+        },
+        {
+          "id": 20,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 20
+            }
+          },
+          "showLegend": true,
+          "minScale": 100000,
+          "maxScale": 0,
+          "parentLayerId": 17,
+          "disablePopup": false,
+          "name": "Traffic Incidents Detailed",
+          "defaultVisibility": true
+        },
+        {
+          "id": 57,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 57
+            }
+          },
+          "showLegend": true,
+          "minScale": 100000,
+          "maxScale": 0,
+          "parentLayerId": 17,
+          "disablePopup": false,
+          "name": "Road Closures Detailed",
+          "defaultVisibility": true
+        },
+        {
+          "id": 21,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 21
+            }
+          },
+          "showLegend": true,
+          "minScale": 5000001,
+          "maxScale": 0,
+          "parentLayerId": 16,
+          "disablePopup": false,
+          "subLayerIds": [
+            22,
+            122,
+            23,
+            123
+          ],
+          "name": "Europe Traffic",
+          "defaultVisibility": true
+        },
+        {
+          "id": 22,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 22
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 21,
+          "disablePopup": false,
+          "name": "Live Traffic",
+          "defaultVisibility": false
+        },
+        {
+          "id": 122,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 122
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 21,
+          "disablePopup": false,
+          "name": "Live Traffic (Legacy)",
+          "defaultVisibility": false
+        },
+        {
+          "id": 23,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 23
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 21,
+          "disablePopup": false,
+          "name": "Traffic",
+          "defaultVisibility": true
+        },
+        {
+          "id": 123,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 123
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 21,
+          "disablePopup": false,
+          "name": "Traffic (Legacy)",
+          "defaultVisibility": false
+        },
+        {
+          "id": 24,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 24
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": -1,
+          "disablePopup": false,
+          "subLayerIds": [
+            25,
+            29
+          ],
+          "name": "Middle East And Africa",
+          "defaultVisibility": true
+        },
+        {
+          "id": 25,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 25
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 24,
+          "disablePopup": false,
+          "subLayerIds": [
+            26,
+            58,
+            27,
+            59,
+            28,
+            60
+          ],
+          "name": "Middle East And Africa Traffic Incidents",
+          "defaultVisibility": true
+        },
+        {
+          "id": 26,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 26
+            }
+          },
+          "showLegend": true,
+          "minScale": 25000001,
+          "maxScale": 400001,
+          "parentLayerId": 25,
+          "disablePopup": false,
+          "name": "Traffic Incidents Overview",
+          "defaultVisibility": false
+        },
+        {
+          "id": 58,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 58
+            }
+          },
+          "showLegend": true,
+          "minScale": 25000001,
+          "maxScale": 400001,
+          "parentLayerId": 25,
+          "disablePopup": false,
+          "name": "Road Closures Overview",
+          "defaultVisibility": false
+        },
+        {
+          "id": 27,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 27
+            }
+          },
+          "showLegend": true,
+          "minScale": 400000,
+          "maxScale": 100001,
+          "parentLayerId": 25,
+          "disablePopup": false,
+          "name": "Traffic Incidents Intermediate",
+          "defaultVisibility": true
+        },
+        {
+          "id": 59,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 59
+            }
+          },
+          "showLegend": true,
+          "minScale": 400000,
+          "maxScale": 100001,
+          "parentLayerId": 25,
+          "disablePopup": false,
+          "name": "Road Closures Intermediate",
+          "defaultVisibility": true
+        },
+        {
+          "id": 28,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 28
+            }
+          },
+          "showLegend": true,
+          "minScale": 100000,
+          "maxScale": 0,
+          "parentLayerId": 25,
+          "disablePopup": false,
+          "name": "Traffic Incidents Detailed",
+          "defaultVisibility": true
+        },
+        {
+          "id": 60,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 60
+            }
+          },
+          "showLegend": true,
+          "minScale": 100000,
+          "maxScale": 0,
+          "parentLayerId": 25,
+          "disablePopup": false,
+          "name": "Road Closures Detailed",
+          "defaultVisibility": true
+        },
+        {
+          "id": 29,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 29
+            }
+          },
+          "showLegend": true,
+          "minScale": 10000001,
+          "maxScale": 0,
+          "parentLayerId": 24,
+          "disablePopup": false,
+          "subLayerIds": [
+            30,
+            130,
+            31,
+            131
+          ],
+          "name": "Middle East And Africa Traffic",
+          "defaultVisibility": true
+        },
+        {
+          "id": 30,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 30
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 29,
+          "disablePopup": false,
+          "name": "Live Traffic",
+          "defaultVisibility": false
+        },
+        {
+          "id": 130,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 130
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 29,
+          "disablePopup": false,
+          "name": "Live Traffic (Legacy)",
+          "defaultVisibility": false
+        },
+        {
+          "id": 31,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 31
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 29,
+          "disablePopup": false,
+          "name": "Traffic",
+          "defaultVisibility": true
+        },
+        {
+          "id": 131,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 131
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 29,
+          "disablePopup": false,
+          "name": "Traffic (Legacy)",
+          "defaultVisibility": false
+        },
+        {
+          "id": 40,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 40
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": -1,
+          "disablePopup": false,
+          "subLayerIds": [
+            45,
+            41
+          ],
+          "name": "Asia Pacific",
+          "defaultVisibility": true
+        },
+        {
+          "id": 45,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 45
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 40,
+          "disablePopup": false,
+          "subLayerIds": [
+            46,
+            61,
+            47,
+            62,
+            48,
+            63
+          ],
+          "name": "Asia Pacific Traffic Incidents",
+          "defaultVisibility": true
+        },
+        {
+          "id": 46,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 46
+            }
+          },
+          "showLegend": true,
+          "minScale": 25000001,
+          "maxScale": 400001,
+          "parentLayerId": 45,
+          "disablePopup": false,
+          "name": "Traffic Incidents Overview",
+          "defaultVisibility": false
+        },
+        {
+          "id": 61,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 61
+            }
+          },
+          "showLegend": true,
+          "minScale": 25000001,
+          "maxScale": 400001,
+          "parentLayerId": 45,
+          "disablePopup": false,
+          "name": "Road Closures Overview",
+          "defaultVisibility": false
+        },
+        {
+          "id": 47,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 47
+            }
+          },
+          "showLegend": true,
+          "minScale": 400000,
+          "maxScale": 100001,
+          "parentLayerId": 45,
+          "disablePopup": false,
+          "name": "Traffic Incidents Intermediate",
+          "defaultVisibility": true
+        },
+        {
+          "id": 62,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 62
+            }
+          },
+          "showLegend": true,
+          "minScale": 400000,
+          "maxScale": 100001,
+          "parentLayerId": 45,
+          "disablePopup": false,
+          "name": "Road Closures Intermediate",
+          "defaultVisibility": true
+        },
+        {
+          "id": 48,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 48
+            }
+          },
+          "showLegend": true,
+          "minScale": 100000,
+          "maxScale": 0,
+          "parentLayerId": 45,
+          "disablePopup": false,
+          "name": "Traffic Incidents Detailed",
+          "defaultVisibility": true
+        },
+        {
+          "id": 63,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 63
+            }
+          },
+          "showLegend": true,
+          "minScale": 100000,
+          "maxScale": 0,
+          "parentLayerId": 45,
+          "disablePopup": false,
+          "name": "Road Closures Detailed",
+          "defaultVisibility": true
+        },
+        {
+          "id": 41,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 41
+            }
+          },
+          "showLegend": true,
+          "minScale": 10000001,
+          "maxScale": 0,
+          "parentLayerId": 40,
+          "disablePopup": false,
+          "subLayerIds": [
+            42,
+            142,
+            43,
+            143
+          ],
+          "name": "Asia Pacific Traffic",
+          "defaultVisibility": true
+        },
+        {
+          "id": 42,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 42
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 41,
+          "disablePopup": false,
+          "name": "Live Traffic",
+          "defaultVisibility": false
+        },
+        {
+          "id": 142,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 142
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 41,
+          "disablePopup": false,
+          "name": "Live Traffic (Legacy)",
+          "defaultVisibility": false
+        },
+        {
+          "id": 43,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 43
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 41,
+          "disablePopup": false,
+          "name": "Traffic",
+          "defaultVisibility": true
+        },
+        {
+          "id": 143,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 143
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 41,
+          "disablePopup": false,
+          "name": "Traffic (Legacy)",
+          "defaultVisibility": false
+        },
+        {
+          "id": 32,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 32
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": -1,
+          "disablePopup": false,
+          "subLayerIds": [
+            33
+          ],
+          "name": "India",
+          "defaultVisibility": false
+        },
+        {
+          "id": 33,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 33
+            }
+          },
+          "showLegend": true,
+          "minScale": 10000001,
+          "maxScale": 0,
+          "parentLayerId": 32,
+          "disablePopup": false,
+          "subLayerIds": [
+            34,
+            134,
+            35,
+            135
+          ],
+          "name": "India Traffic",
+          "defaultVisibility": true
+        },
+        {
+          "id": 34,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 34
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 33,
+          "disablePopup": false,
+          "name": "Live Traffic",
+          "defaultVisibility": false
+        },
+        {
+          "id": 134,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 134
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 33,
+          "disablePopup": false,
+          "name": "Live Traffic (Legacy)",
+          "defaultVisibility": false
+        },
+        {
+          "id": 35,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 35
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 33,
+          "disablePopup": false,
+          "name": "Traffic",
+          "defaultVisibility": true
+        },
+        {
+          "id": 135,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 135
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 33,
+          "disablePopup": false,
+          "name": "Traffic (Legacy)",
+          "defaultVisibility": false
+        },
+        {
+          "id": 36,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 36
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": -1,
+          "disablePopup": false,
+          "subLayerIds": [
+            37
+          ],
+          "name": "South East Asia",
+          "defaultVisibility": false
+        },
+        {
+          "id": 37,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 37
+            }
+          },
+          "showLegend": true,
+          "minScale": 10000001,
+          "maxScale": 0,
+          "parentLayerId": 36,
+          "disablePopup": false,
+          "subLayerIds": [
+            38,
+            138,
+            39,
+            139
+          ],
+          "name": "South East Asia Traffic",
+          "defaultVisibility": true
+        },
+        {
+          "id": 38,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 38
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 37,
+          "disablePopup": false,
+          "name": "Live Traffic",
+          "defaultVisibility": false
+        },
+        {
+          "id": 138,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 138
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 37,
+          "disablePopup": false,
+          "name": "Live Traffic (Legacy)",
+          "defaultVisibility": false
+        },
+        {
+          "id": 39,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 39
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 37,
+          "disablePopup": false,
+          "name": "Traffic",
+          "defaultVisibility": true
+        },
+        {
+          "id": 139,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 139
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 0,
+          "parentLayerId": 37,
+          "disablePopup": false,
+          "name": "Traffic (Legacy)",
+          "defaultVisibility": false
+        },
+        {
+          "id": 44,
+          "layerDefinition": {
+            "drawingInfo": {
+              "showLabels": true,
+              "transparency": 0
+            },
+            "source": {
+              "type": "mapLayer",
+              "mapLayerId": 44
+            }
+          },
+          "showLegend": true,
+          "minScale": 0,
+          "maxScale": 1000001,
+          "parentLayerId": -1,
+          "disablePopup": false,
+          "name": "Network Dataset Extents",
+          "defaultVisibility": false
+        }
+      ],
+      "visibleLayers": [
+        0,
+        1,
+        3,
+        50,
+        4,
+        51,
+        5,
+        7,
+        8,
+        9,
+        11,
+        53,
+        12,
+        54,
+        13,
+        15,
+        16,
+        17,
+        19,
+        56,
+        20,
+        57,
+        21,
+        23,
+        24,
+        25,
+        27,
+        59,
+        28,
+        60,
+        29,
+        31,
+        40,
+        45,
+        47,
+        62,
+        48,
+        63,
+        41,
+        43,
+        33,
+        35,
+        37,
+        39
+      ]
+    },
+    {
+      "id": "1a186b6974c-layer-19",
+      "disablePopup": true,
+      "title": "Traffic cameras • Montréal",
+      "url": "https://services.arcgis.com/wjcPoefzjpzCgffS/arcgis/rest/services/Montreal/FeatureServer/0",
+      "visibility": false,
+      "itemId": "583722e372b84994b4af3f893fc09cf0",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "minScale": 65000,
+        "elevationInfo": {
+          "mode": "relativeToGround",
+          "offset": 5
+        },
+        "fieldConfigurations": [
+          {
+            "name": "nid",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "id_camera",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "id_arrondissement",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "latitude",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "longitude",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "label": "Live traffic cameras",
+            "symbol": {
+              "type": "PointSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Icon",
+                  "material": {
+                    "color": [
+                      255,
+                      107,
+                      90
+                    ]
+                  },
+                  "resource": {
+                    "dataURI": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23000' d='M8 20h10l5-7h18l5 7h10a6 6 0 0 1 6 6v24a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6V26a6 6 0 0 1 6-6zm24 7a14 14 0 1 0 0 28 14 14 0 0 0 0-28zm0 6a8 8 0 1 1 0 16 8 8 0 0 1 0-16z'/%3E%3C/svg%3E"
+                  },
+                  "size": 19,
+                  "outline": {
+                    "color": [
+                      58,
+                      12,
+                      8
+                    ],
+                    "size": 1.2
+                  },
+                  "occludedVisibility": {
+                    "mode": "adaptive"
+                  }
+                }
+              ],
+              "verticalOffset": {
+                "screenLength": 18,
+                "minWorldLength": 5,
+                "maxWorldLength": 70
+              },
+              "callout": {
+                "type": "line",
+                "color": [
+                  255,
+                  107,
+                  90
+                ],
+                "transparency": 28,
+                "size": 1.2
+              }
+            }
+          }
+        }
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "arrondissement",
+                "isEditable": true,
+                "label": "Borough",
+                "visible": true
+              },
+              {
+                "fieldName": "axe_routier_nord_sud",
+                "isEditable": true,
+                "label": "North–south road",
+                "visible": true
+              },
+              {
+                "fieldName": "axe_routier_est_ouest",
+                "isEditable": true,
+                "label": "East–west road",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "title": "{titre}"
+      }
+    },
+    {
+      "id": "1a186ce9cbb-layer-21",
+      "opacity": 0.82,
+      "disablePopup": false,
+      "title": "Buildings • Esri-hosted OSM 3D citywide",
+      "url": "https://basemaps3d.arcgis.com/arcgis/rest/services/OpenStreetMap3D_Buildings_v1/SceneServer/layers/0",
+      "visibility": false,
+      "layerDefinition": {
+        "minScale": 0,
+        "maxScale": 0,
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "MeshSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Fill",
+                  "material": {
+                    "color": [
+                      176,
+                      190,
+                      202
+                    ],
+                    "transparency": 8,
+                    "colorMixMode": "replace"
+                  },
+                  "edges": {
+                    "type": "solid",
+                    "color": [
+                      32,
+                      43,
+                      54
+                    ],
+                    "transparency": 58,
+                    "size": 0.55
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "layerType": "ArcGISSceneServiceLayer",
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "building",
+                "isEditable": true,
+                "label": "Building type",
+                "visible": true
+              },
+              {
+                "fieldName": "height",
+                "isEditable": true,
+                "label": "Height",
+                "visible": true
+              },
+              {
+                "fieldName": "building_levels",
+                "isEditable": true,
+                "label": "Levels",
+                "visible": true
+              },
+              {
+                "fieldName": "OSMID",
+                "isEditable": true,
+                "label": "OpenStreetMap ID",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "title": "{name}"
+      }
+    },
+    {
+      "id": "1a188e05dc5-layer-26",
+      "title": "Zoning • Verdun",
+      "url": "https://services2.arcgis.com/lU30gRuw5GC93TLI/arcgis/rest/services/Zonage_vue_publique/FeatureServer/0",
+      "visibility": true,
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "definitionExpression": null,
+        "drawingInfo": {
+          "labelingInfo": [
+            {
+              "name": "Classe d’étiquettes 1",
+              "labelExpression": "[IdZone]",
+              "labelExpressionInfo": {
+                "expression": "$feature.IdZone"
+              },
+              "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+              "maxScale": 0,
+              "minScale": 8277.019424,
+              "symbol": {
+                "type": "LabelSymbol3D",
+                "symbolLayers": [
+                  {
+                    "type": "Text",
+                    "font": {
+                      "family": "Arial"
+                    },
+                    "halo": {
+                      "color": [
+                        211,
+                        211,
+                        211
+                      ],
+                      "size": 1
+                    },
+                    "material": {
+                      "color": [
+                        105,
+                        105,
+                        105
+                      ]
+                    },
+                    "size": 10,
+                    "text": ""
+                  }
+                ]
+              },
+              "useCodedValues": true
+            }
+          ],
+          "renderer": {
+            "type": "uniqueValue",
+            "visualVariables": [
+              {
+                "type": "sizeInfo",
+                "valueExpressionTitle": "Personnalisée",
+                "axis": "height",
+                "stops": [
+                  {
+                    "size": 3.9212269083304285,
+                    "value": 4767
+                  },
+                  {
+                    "size": 1.9606134541652143,
+                    "value": 14898
+                  },
+                  {
+                    "size": 0.9803067270826071,
+                    "value": 59592
+                  },
+                  {
+                    "size": 0,
+                    "value": 119185
+                  }
+                ],
+                "target": "outline"
+              }
+            ],
+            "field1": "AffectationPrincipale",
+            "fieldDelimiter": ",",
+            "uniqueValueGroups": [
+              {
+                "heading": "",
+                "classes": [
+                  {
+                    "description": "Commerce",
+                    "label": "Commerce",
+                    "symbol": {
+                      "type": "PolygonSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Fill",
+                          "material": {
+                            "color": [
+                              251,
+                              128,
+                              114
+                            ],
+                            "transparency": 30
+                          },
+                          "outline": {
+                            "color": [
+                              168,
+                              168,
+                              157
+                            ],
+                            "transparency": 75,
+                            "size": 1.5
+                          }
+                        }
+                      ]
+                    },
+                    "values": [
+                      [
+                        "C"
+                      ]
+                    ]
+                  },
+                  {
+                    "description": "Equipements collectifs",
+                    "label": "Equipements collectifs",
+                    "symbol": {
+                      "type": "PolygonSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Fill",
+                          "material": {
+                            "color": [
+                              128,
+                              177,
+                              211
+                            ]
+                          },
+                          "outline": {
+                            "color": [
+                              168,
+                              168,
+                              157
+                            ],
+                            "transparency": 75,
+                            "size": 1.5
+                          }
+                        }
+                      ]
+                    },
+                    "values": [
+                      [
+                        "E"
+                      ]
+                    ]
+                  },
+                  {
+                    "description": "Golf",
+                    "label": "Golf",
+                    "symbol": {
+                      "type": "PolygonSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Fill",
+                          "material": {
+                            "color": [
+                              51,
+                              160,
+                              44
+                            ],
+                            "transparency": 30
+                          },
+                          "outline": {
+                            "color": [
+                              168,
+                              168,
+                              157
+                            ],
+                            "transparency": 75,
+                            "size": 1.5
+                          }
+                        }
+                      ]
+                    },
+                    "values": [
+                      [
+                        "G"
+                      ]
+                    ]
+                  },
+                  {
+                    "description": "Habitation",
+                    "label": "Habitation",
+                    "symbol": {
+                      "type": "PolygonSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Fill",
+                          "material": {
+                            "color": [
+                              255,
+                              255,
+                              179
+                            ],
+                            "transparency": 30
+                          },
+                          "outline": {
+                            "color": [
+                              168,
+                              168,
+                              157
+                            ],
+                            "transparency": 75,
+                            "size": 1.5
+                          }
+                        }
+                      ]
+                    },
+                    "values": [
+                      [
+                        "H"
+                      ]
+                    ]
+                  },
+                  {
+                    "description": "Parcs et espaces verts",
+                    "label": "Parcs et espaces verts",
+                    "symbol": {
+                      "type": "PolygonSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Fill",
+                          "material": {
+                            "color": [
+                              178,
+                              223,
+                              138
+                            ],
+                            "transparency": 30
+                          },
+                          "outline": {
+                            "color": [
+                              168,
+                              168,
+                              157
+                            ],
+                            "transparency": 75,
+                            "size": 1.5
+                          }
+                        }
+                      ]
+                    },
+                    "values": [
+                      [
+                        "P"
+                      ]
+                    ]
+                  },
+                  {
+                    "description": "Utilité publique",
+                    "label": "Utilité publique",
+                    "symbol": {
+                      "type": "PolygonSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Fill",
+                          "material": {
+                            "color": [
+                              190,
+                              186,
+                              218
+                            ],
+                            "transparency": 30
+                          },
+                          "outline": {
+                            "color": [
+                              168,
+                              168,
+                              157
+                            ],
+                            "transparency": 75,
+                            "size": 1.5
+                          }
+                        }
+                      ]
+                    },
+                    "values": [
+                      [
+                        "U"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ],
+            "uniqueValueInfos": [
+              {
+                "description": "Commerce",
+                "label": "Commerce",
+                "symbol": {
+                  "type": "PolygonSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Fill",
+                      "material": {
+                        "color": [
+                          251,
+                          128,
+                          114
+                        ],
+                        "transparency": 30
+                      },
+                      "outline": {
+                        "color": [
+                          168,
+                          168,
+                          157
+                        ],
+                        "transparency": 75,
+                        "size": 1.5
+                      }
+                    }
+                  ]
+                },
+                "value": "C"
+              },
+              {
+                "description": "Equipements collectifs",
+                "label": "Equipements collectifs",
+                "symbol": {
+                  "type": "PolygonSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Fill",
+                      "material": {
+                        "color": [
+                          128,
+                          177,
+                          211
+                        ]
+                      },
+                      "outline": {
+                        "color": [
+                          168,
+                          168,
+                          157
+                        ],
+                        "transparency": 75,
+                        "size": 1.5
+                      }
+                    }
+                  ]
+                },
+                "value": "E"
+              },
+              {
+                "description": "Golf",
+                "label": "Golf",
+                "symbol": {
+                  "type": "PolygonSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Fill",
+                      "material": {
+                        "color": [
+                          51,
+                          160,
+                          44
+                        ],
+                        "transparency": 30
+                      },
+                      "outline": {
+                        "color": [
+                          168,
+                          168,
+                          157
+                        ],
+                        "transparency": 75,
+                        "size": 1.5
+                      }
+                    }
+                  ]
+                },
+                "value": "G"
+              },
+              {
+                "description": "Habitation",
+                "label": "Habitation",
+                "symbol": {
+                  "type": "PolygonSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Fill",
+                      "material": {
+                        "color": [
+                          255,
+                          255,
+                          179
+                        ],
+                        "transparency": 30
+                      },
+                      "outline": {
+                        "color": [
+                          168,
+                          168,
+                          157
+                        ],
+                        "transparency": 75,
+                        "size": 1.5
+                      }
+                    }
+                  ]
+                },
+                "value": "H"
+              },
+              {
+                "description": "Parcs et espaces verts",
+                "label": "Parcs et espaces verts",
+                "symbol": {
+                  "type": "PolygonSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Fill",
+                      "material": {
+                        "color": [
+                          178,
+                          223,
+                          138
+                        ],
+                        "transparency": 30
+                      },
+                      "outline": {
+                        "color": [
+                          168,
+                          168,
+                          157
+                        ],
+                        "transparency": 75,
+                        "size": 1.5
+                      }
+                    }
+                  ]
+                },
+                "value": "P"
+              },
+              {
+                "description": "Utilité publique",
+                "label": "Utilité publique",
+                "symbol": {
+                  "type": "PolygonSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Fill",
+                      "material": {
+                        "color": [
+                          190,
+                          186,
+                          218
+                        ],
+                        "transparency": 30
+                      },
+                      "outline": {
+                        "color": [
+                          168,
+                          168,
+                          157
+                        ],
+                        "transparency": 75,
+                        "size": 1.5
+                      }
+                    }
+                  ]
+                },
+                "value": "U"
+              }
+            ]
+          }
+        }
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "AffectationPrincipale",
+                "isEditable": true,
+                "label": "Category / Affectation",
+                "visible": true
+              },
+              {
+                "fieldName": "AliasGrille",
+                "isEditable": true,
+                "label": "Regulation / Grille",
+                "visible": true
+              },
+              {
+                "fieldName": "LienGrille",
+                "isEditable": true,
+                "label": "Official regulation / Règlement officiel",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "title": "Zone {IdZone}"
+      }
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "gray-base-layer",
+        "opacity": 1,
+        "title": "Light Gray Base",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/291da5eab3a0412593b66d384379f89f/resources/styles/root.json"
+      },
+      {
+        "id": "gray-reference-layer",
+        "opacity": 1,
+        "title": "Light Gray Reference",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/1768e8369a214dfab4e2167d5c5f2454/resources/styles/root.json",
+        "isReference": true
+      }
+    ],
+    "id": "gray-vector",
+    "title": "Light Gray Canvas",
+    "elevationLayers": [
+      {
+        "id": "worldElevation",
+        "listMode": "show",
+        "title": "Terrain3D",
+        "url": "https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer",
+        "layerType": "ArcGISTiledElevationServiceLayer"
+      }
+    ]
+  },
+  "ground": {
+    "layers": [
+      {
+        "id": "worldElevation",
+        "listMode": "show",
+        "title": "Terrain3D",
+        "url": "https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer",
+        "layerType": "ArcGISTiledElevationServiceLayer"
+      }
+    ],
+    "transparency": 0,
+    "groundId": "world-elevation"
+  },
+  "heightModelInfo": {
+    "heightModel": "gravity_related_height",
+    "heightUnit": "meter"
+  },
+  "version": "1.40",
+  "authoringApp": "ArcGIS API for JavaScript",
+  "authoringAppVersion": "5.1",
+  "spatialReference": {
+    "latestWkid": 3857,
+    "wkid": 102100
+  },
+  "viewingMode": "global",
+  "initialState": {
+    "environment": {
+      "lighting": {
+        "type": "virtual"
+      },
+      "atmosphereEnabled": true,
+      "starsEnabled": false,
+      "weather": {
+        "type": "sunny",
+        "cloudCover": 0.5
+      }
+    },
+    "viewpoint": {
+      "camera": {
+        "position": {
+          "spatialReference": {
+            "latestWkid": 3857,
+            "wkid": 102100
+          },
+          "x": -8183198.905039711,
+          "y": 5691697.041357212,
+          "z": 4151.048629214056
+        },
+        "heading": 325.00000000000273,
+        "tilt": 62.00000000000193
+      },
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3857,
+          "wkid": 102100
+        },
+        "xmin": -8194774.4102706,
+        "ymin": 5697429.609156613,
+        "xmax": -8183758.707122358,
+        "ymax": 5703282.990371561
+      }
+    }
+  }
+}
